@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section id="home" class="hero">
+    <h2>Hello, I'm Sachin </h2>
+    <img src="god.jpeg" alt="Profile Photo">
+    <p>A passionate Web Developer skilled in HTML, CSS, JavaScript, and building modern web applications.</p>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+      <img src="S.jpg" alt="About Me">
+      <div class="about-text">
+        <p>Hello! I'm Sachin Kumar, a 3rd-year B.Tech Computer Science student at AKTU with a strong interest in web development. I enjoy creating visually appealing, user-friendly, and functional websites.</p>
+        <p><strong>Education:</strong> B.Tech in Computer Science (Ongoing)</p>
+        <p><strong>Experience:</strong> Internship in Java Programming at CodSoft, personal finance web application with Flask, and multiple web projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Personal Finance Web App</h3>
+        <p>A Flask-based app to manage transactions, generate reports, and set financial goals.</p>
+      </div>
+      <div class="project-card">
+        <h3>Stopwatch App</h3>
+        <p>Built with HTML, CSS, and JavaScript to start, pause, reset, and track lap times.</p>
+      </div>
+      <div class="project-card">
+        <h3>Weather App</h3>
+        <p>A responsive web app using OpenWeather API to fetch real-time weather data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact">
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>&copy; 2025 Sachin Kumar | All Rights Reserved</p>
+  </footer>
+
+  <!-- Link to JS -->
+  <script src="script.js"></script>
+</body>
+</html>
